@@ -14,7 +14,7 @@ Construyo interfaces web **seguras desde el diseño**, con la IA dentro de mi fl
 
 ![Disponible](https://img.shields.io/badge/●%20Disponible%20para%20proyectos%20y%20empleo-39FF14?style=flat-square&labelColor=0b0d12)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=0b0d12)](https://fk-shield-web.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=0b0d12)](https://fkshield.duckdns.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismael-perez-segura)
 [![GitHub](https://img.shields.io/badge/GitHub-0B0D12?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FKShield)
 
@@ -120,7 +120,7 @@ Desde pequeño me gustó **crear las herramientas que yo mismo necesitaba**: un 
 
 <br>
 
-**[→ Entra en mi portfolio: fk-shield-web.vercel.app](https://fk-shield-web.vercel.app)**
+**[→ Entra en mi portfolio: fkshield.duckdns.org](https://fkshield.duckdns.org)**
 
 </div>
 
@@ -144,7 +144,7 @@ I build web interfaces that are **secure by design**, with AI inside my workflow
 
 ![Available](https://img.shields.io/badge/●%20Available%20for%20projects%20and%20work-39FF14?style=flat-square&labelColor=0b0d12)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=0b0d12)](https://fk-shield-web.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=0b0d12)](https://fkshield.duckdns.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismael-perez-segura)
 [![GitHub](https://img.shields.io/badge/GitHub-0B0D12?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FKShield)
 
@@ -206,6 +206,6 @@ Since I was a kid I loved **building the tools I needed myself**: a launcher, a 
 
 <div align="center">
 
-**[→ Visit my portfolio: fk-shield-web.vercel.app](https://fk-shield-web.vercel.app)**
+**[→ Visit my portfolio: fkshield.duckdns.org](https://fkshield.duckdns.org)**
 
 </div>
